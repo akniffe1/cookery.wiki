@@ -22,4 +22,4 @@ Chop 1 onion  and 1 potatoes into sixths and apply to the bottom of a cold, dry 
 Place roast on top of onion and potatoes and fill with a drinksble, sweet.white win until the vegetables are covered. 
 
 # oven
-30 min/ half lb @350 losely covered with foil until internal temp at 160. This is better closer to medium well.
+30 min/ half lb @350 losely covered with foil until internal temp at 150. Then uncover and coom until internal temp.hits 160-165. This is better closer to medium well.let rest 20 min before carving and drizzle pan drippings over. Garnish with the pan onions. 
